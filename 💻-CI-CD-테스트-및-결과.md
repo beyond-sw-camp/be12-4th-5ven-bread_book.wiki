@@ -4,6 +4,6 @@
 
 # 무중단 배포
 
-## Back
+- <strong>Back</strong>
 
 ![bluegreen](https://github.com/user-attachments/assets/1ff57dfc-ba2d-4aa8-b104-4276ef5b8267)
