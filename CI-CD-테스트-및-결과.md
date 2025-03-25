@@ -1,6 +1,6 @@
 # 젠킨스 파이프 라인
 
-<img src="https://github.com/user-attachments/assets/38cf0116-0cf3-42c7-bc59-e2aa48a74dcc" width="400" heigh="400" />
+<img src="https://github.com/user-attachments/assets/38cf0116-0cf3-42c7-bc59-e2aa48a74dcc" width="600" heigh="600" />
 
 # K8S Blue/Green 배포
 
