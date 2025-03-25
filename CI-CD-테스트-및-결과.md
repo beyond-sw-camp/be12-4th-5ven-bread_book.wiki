@@ -10,5 +10,5 @@
 
 - <strong>Back</strong>
 
-<img src="https://github.com/user-attachments/assets/1ff57dfc-ba2d-4aa8-b104-4276ef5b8267" width="600" heigh="400" />
+<img src="https://github.com/user-attachments/assets/1ff57dfc-ba2d-4aa8-b104-4276ef5b8267" width="600" heigh="200" />
 
