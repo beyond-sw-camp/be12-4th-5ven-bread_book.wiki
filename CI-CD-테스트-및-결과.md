@@ -4,7 +4,7 @@
 
 # K8S Blue/Green 배포
 
-<img src="https://github.com/user-attachments/assets/68f3811e-6036-41c7-a0b5-80029c6970ec" width="600" heigh="400" />
+<img src="https://github.com/user-attachments/assets/fc2f3144-9039-4b0e-a2d0-b10a508b4ac6" width="600" heigh="400" />
 
 # 무중단 배포
 
